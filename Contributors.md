@@ -1952,3 +1952,4 @@ Gayathri Kakumanu
 - [Kian Emami](https://github.com/kianemami1394)
 - [Vivek Maddheshiya](https://github.com/vivekmaddy16)
 - [Erik Sedin](https://github.com/Eriksedin08-hue)
+- [Viacheslav Baliura](https://github.com/ISHA-K1)
